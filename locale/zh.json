@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reframe 提示词优化",
+    "description": "在输入框工具栏加一个 Reframe 按钮：用当前会话模型按 reframe 方法重写草稿，先预览改动要点，确认后再替换输入框；必需的模糊点会要求执行 Agent 先提问。",
+    "detail": "docs/DETAIL.md"
+  }
+}

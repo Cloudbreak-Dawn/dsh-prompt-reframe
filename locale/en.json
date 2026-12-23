@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reframe prompt rewriter",
+    "description": "Adds a Reframe button to the composer toolbar: rewrites the draft with the current session model using the reframe method, previews the rewritten prompt and change notes, and replaces the draft only after confirmation. Material ambiguities are turned into questions the executing agent must ask first.",
+    "detail": "docs/DETAIL.md"
+  }
+}

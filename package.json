@@ -1,0 +1,49 @@
+{
+  "name": "dsh-prompt-reframe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reframe prompt rewriter button for the DSH composer.",
+  "license": "MIT",
+  "author": "Cloudbreak-Dawn",
+  "homepage": "https://github.com/Cloudbreak-Dawn/dsh-prompt-reframe#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cloudbreak-Dawn/dsh-prompt-reframe.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "prompt",
+    "reframe"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node test/handler.test.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
